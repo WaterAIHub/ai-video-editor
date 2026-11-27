@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 精剪製片助手"
+  short_description: "將文字稿或原片整理成旁白、分鏡及字幕，有可用工具時繼續製作影片"
+  default_prompt: "用 $ai-video-editor 處理我提供的稿件或原片，沿用已確認規格，完成製作包；有可用工具及相應授權時繼續輸出影片。"
